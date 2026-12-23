@@ -1,0 +1,6 @@
+my scm lab assignmnet
+Student Marks Calculator
+Author: Your Name
+Roll Number: Your Roll No
+Course: Software Configuration Management
+This project calculates total marks, average, and grade for a student.

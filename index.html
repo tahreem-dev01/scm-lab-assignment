@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Calculator</title>
+    <style>
+        body { font-family: Arial; max-width: 500px; margin: 40px auto; }
+        input { display: block; margin: 8px 0; padding: 6px; width: 100%; }
+        button { padding: 8px 16px; background: #007bff; color: white; border: none; cursor: pointer; }
+        #result { margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Student Marks Calculator</h1>
+    <input type="number" id="m1" placeholder="Subject 1 marks">
+    <input type="number" id="m2" placeholder="Subject 2 marks">
+    <input type="number" id="m3" placeholder="Subject 3 marks">
+    <input type="number" id="m4" placeholder="Subject 4 marks">
+    <input type="number" id="m5" placeholder="Subject 5 marks">
+    <button onclick="calculate()">Calculate</button>
+    <div id="result"></div>
+    <script>
+        function calculate() {
+            let marks = [1,2,3,4,5].map(i => parseFloat(document.getElementById('m'+i).value) || 0);
+            let total = marks.reduce((a,b) => a+b, 0);
+            let avg = total / 5;
+            let grade = avg >= 80 ? "A" : avg >= 70 ? "B" : avg >= 60 ? "C" : avg >= 50 ? "D" : "F";
+            document.getElementById('result').innerText =
+                `Total: ${total} | Average: ${avg.toFixed(2)} | Grade: ${grade}`;
+        }
+    </script>
+</body>
+</html>
