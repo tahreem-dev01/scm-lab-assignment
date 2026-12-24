@@ -244,7 +244,7 @@ def get_grade(average):
 def main():
     print("=== Student Marks Calculator ===")
     marks = []
-    for i in range(1, 6):
+    for i in range(1, 3):
         mark = float(input(f"Enter marks for subject {i}: "))
         marks.append(mark)
 
@@ -257,4 +257,4 @@ def main():
     print(f"Grade: {grade}")
 
 if __name__ == "__main__":
-    main()
+    main()# update 1
